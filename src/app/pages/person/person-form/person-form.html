@@ -1,0 +1,22 @@
+<h2>Agregar Persona</h2>
+<form [formGroup]="form">
+  <mat-form-field class="w-100">
+    <mat-label>First Name</mat-label>
+    <input matInput formControlName="firstName">
+  </mat-form-field>
+
+  <mat-form-field class="w-100">
+    <mat-label>Last Name</mat-label>
+    <input matInput formControlName="lastName">
+  </mat-form-field>
+
+  <mat-form-field class="w-100">
+    <mat-label>Email</mat-label>
+    <input matInput formControlName="email">
+  </mat-form-field>
+
+  <div class="actions">
+    <button mat-raised-button color="primary" (click)="save()" [disabled]="form.invalid">Guardar</button>
+    <button mat-button (click)="close()">Cancelar</button>
+  </div>
+</form>

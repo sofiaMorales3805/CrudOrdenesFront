@@ -1,11 +1,13 @@
 import { Component, signal } from '@angular/core';
+import { Navbar } from './layout/navbar/navbar';
 import { RouterOutlet } from '@angular/router';
 
 @Component({
   selector: 'app-root',
   imports: [RouterOutlet],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrl: './app.css',
+  template: `<app-navbar></app-navbar>`,
 })
 export class App {
   protected readonly title = signal('app4-LaboratorioFrontend');
